@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plateforme CE2-CM1</title>
+<meta name="claude:search" content="Cahier de devoirs CE2-CM1 dans un stade de football : le travail se remplit et se corrige tout seul : exercices dans toutes les matières du programme national (français, maths, questionner le monde, EMC, langue vivante, arts, musique, EPS), jusqu’à cinq niveaux de difficulté avec défis, indices, révisions des erreurs et fiche de cours pour chaque thème. Espace adulte pour choisir ce qui est travaillé en classe en ce moment et suivre le temps passé, les résultats et les niveaux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Sofia+Sans:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="img/stade.webp" media="(min-width:641px)">
+<link rel="preload" as="image" href="img/stade-m.webp" media="(max-width:640px)">
+<script>
+window.CE2={themes:[],
+ R:{int:(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick:a=>a[Math.floor(Math.random()*a.length)],
+    shuf:a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]),
+    sample:(a,n)=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).slice(0,n).map(x=>x[1]),
+    chance:p=>Math.random()<p},
+ lang:()=>(window.CE2_LANG||'')};
+CE2.theme=t=>{CE2.themes.push(t)};
+</script>
+<script src="c-fr.js"></script>
+<script src="c-ma.js"></script>
+<script src="c-autres.js"></script>
+<script src="c-plus.js"></script>
+<script src="c-pdj.js"></script>
+<script src="c-cm1.js"></script>
+<script src="c-atelier.js"></script>
+<script src="c-eval.js"></script>
+<script src="c-champion.js"></script>
+<script src="c-champion2.js"></script>
+<script src="icones.js"></script>
+<script src="mouvement.js"></script>
+<script src="foot.js"></script>
+</head>
+<body>
+<div id="stage" aria-hidden="true">
+ <div class="vue v-home"><picture><source media="(max-width:640px)" srcset="img/stade-m.webp"><img src="img/stade.webp" alt=""></picture></div>
+ <div class="vue v-club"><img src="img/club.webp" alt="" loading="lazy"></div>
+ <div class="vue v-gazon"><img src="img/gazon.webp" alt=""></div>
+ <div id="ombre"></div><div id="balle"><i class="bl"></i></div><div id="jongle"></div>
+</div>
+<div id="banner"></div>
+<div id="app"><div class="attente">Chargement…</div></div>
+<dialog id="dlg"><div class="dlg" id="dlgc"></div></dialog>
+<div id="fx"></div>
+<canvas id="conf" aria-hidden="true"></canvas>
+<div id="toast" role="status"></div>
+<script src="compte.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
